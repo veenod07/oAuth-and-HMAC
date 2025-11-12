@@ -6,8 +6,8 @@ app = Flask(__name__)
 app.secret_key = "my_demo_secret"  # for session
 
 # Replace with your credentials from Google Console
-CLIENT_ID = "35615695497-oqujooont598vtqfr0khg65lk3mcrsnl.apps.googleusercontent.com"
-CLIENT_SECRET = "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"
+CLIENT_ID = "<Replace with your client ID>"
+CLIENT_SECRET = "<Replace with your CLient Secret>"
 REDIRECT_URI = "http://127.0.0.1:5000/callback"
 
 # Google's OAuth 2.0 URLs
